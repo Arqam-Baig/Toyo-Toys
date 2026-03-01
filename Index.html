@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+     <style>
+      .carousel-inner{
+        height:  1000px !important;
+      }
+      body{
+      font-family: Georgia, 'Times New Roman', Times, serif;
+        background-color: rgb(248, 248, 248);
+         overflow-x: hidden;
+      }
+      .card:hover{
+        transform: scale(1.05);
+        transition: 0.5s ease;
+      }
+      .circle{
+        border-radius: 50%;  width: 40px; height :40px;
+        padding: 5px 10px 0px 10px;
+      }
+      .card{
+        width: 500px;
+      }
+      #pp{
+        font-weight: bold;
+       font-family: 'Times New Roman', Times, serif;
+       background-color: #7DBCFF;
+      }
+
+    
+      
+       
+     </style>
+     <link rel="stylesheet" href="image/">
+     <link rel="stylesheet" href="footer.css">
+
+
+
+</head>
+<body>
+  
+
+  <!--navber-->
+ <div class="container-fluid bg-dark p-5 m-">
+   
+  <nav class="navbar navbar-dark bg-light  fixed-top ">
+  <div class="container-fluid bg-light">
+    <a class="navbar-brand bg-light img-resposnsive" href="Index.html"><img class="img-resposnsive bg-light" src="./image/99.png" alt="Bootstrap" ></a>
+    <button class="navbar-toggler bg-info" style="background-color: #7DBCFF !important;" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon bg-transparent"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-danger" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header bg-danger">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"></h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body  bg-danger">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 bg-danger">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown bg-danger">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Brands
+            </a>
+            
+            <ul class="dropdown-menu bg-warning text-white">
+              <li><a class="dropdown-item" href="Learning Resources.html">Learning Resources</a></li>
+              <li><a class="dropdown-item" href="Crayola.html">Crayola</a></li>
+               <li><a class="dropdown-item" href="Hand2Mind.html">Hand2Mind</a></li>
+              <li>
+              </li>
+            </ul>
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Category
+            </a>
+            <ul class="dropdown-menu bg-warning">
+              <li><a class="dropdown-item" href="Boy.html">Boy</a></li>
+              <li><a class="dropdown-item" href="Girl.html">Girl</a></li>
+               <li><a class="dropdown-item" href="Baby.html">Baby</a></li>
+              <li>
+              </li>
+            </ul>
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Storelocation.html">Store Location</a>
+          </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Age Wise
+            </a>
+            <ul class="dropdown-menu bg-warning">
+              <li><a class="dropdown-item" href="Birth to 24 months.html">Birth to 24 Months</a></li>
+              <li><a class="dropdown-item" href="2 to 6 years.html">2 to 6 Years</a></li>
+              <li><a class="dropdown-item" href="7 to 13 years.html">7 to 13 Years</a></li>
+              <li><a class="dropdown-item" href="14 years & Up.html">14 Years & Up</a></li>
+              <li>
+              </li>
+            </ul>
+           <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="About Us.html">About Us</a>
+          </li>
+          </li>
+        </ul>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+  
+</div>
+<!--navber close-->
+
+
+
+<!---Carousel-->
+<div class="">
+
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators bg-transparent">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./image/uo.avif" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-transparent">
+        
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./image/20.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-transparent">
+        
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./image/po (1).jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-transparent">
+        
+      </div>
+    </div>
+  
+  <div class="carousel-item ">
+      <img src="./image/50.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block bg-transparent">
+        
+    </div>
+
+  </div>
+  <button class="carousel-control-prev " type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon bg-transparent" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon bg-transparent" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div >
+</div>
+
+</div>
+<!---Carousel Close-->
+
+
+
+
+<!---Cards-->
+
+<div class="container-fluid px-5">
+  <div class="row d-flex justify-content-center mt-5 p-3">
+
+    
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card size rounded shadow" >
+  <img src="./image/bw.jpg" class="card-img-top img-resposnsive rounded" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">BMW M5</h2>
+    <h5 class="text-secondary ">Children’s Electric Car BMW Z5 with Remote Control Seatable and Rechargeable Four Wheel Toy car male and female baby car 2-5 Years </h5>
+    <a href="./pdf/bm.docx" download="website_files" class="download-btn btn btn-warning circle" style= ><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs23,500</p>
+     </div>
+</div>
+</div>
+<div class="col-lg-1 col-md-1"></div>
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/cac.webp" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Dancing Cactus</h2>
+    <h5 class=" text-secondary">Recargeable Cute Dancing And Talking Cactus-Large</h5>
+    <a href="./pdf/cac.docx" download="website_files" class="download-btn btn btn-warning circle" ><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs999</p>
+     </div>
+</div>
+</div>
+<div class="col-lg-1 col-md-1"></div>
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/MG_0069.webp" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Wooden Learning Board</h2>
+    <h5 class=" text-secondary">Wooden Alphabet a-z Learning Board-Small </h5>
+    <a href="./pdf/MG.docx" download="website_files" class="download-btn btn btn-warning circle"><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs700</p>
+     </div>
+</div>
+</div>
+
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/gun.webp" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Bazooka Bubble Machine Gun</h2>
+    <h5 class=" text-secondary">Bazooka Bubble Machine Gun Soap Spray 69 Holes Gun </h5>
+    <a href="./pdf/Gun.docx" download="website_files" class="download-btn btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs3,600</p>
+     </div>
+</div>
+</div>
+<div class="col-lg-1 col-md-1"></div>
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/kk.webp" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary ">Electric Miaoki </h2>
+    <h5 class=" text-secondary">Electric Miaoki Universal Tricycle</h5>
+    <a href="./pdf/kk.docx" download="website_files" class="download-btn btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs2,300</p>
+     </div>
+</div>
+</div>
+<div class="col-lg-1 col-md-1"></div>
+
+
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/pony.jpg" class="card-img-top" alt="...">
+  <div class="card-body p=4">
+    <h2 class="card-title text-primary">Magical Pony Horse With Moon Carriage</h2>
+    <h5 class=" text-secondary">Magical Pony Horse With Moon Carriage</h5>
+    <a href="./pdf/pony.docx"     
+ download="website_files" class="download-btn  btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs2,950</p>
+     </div>
+</div>
+</div>
+
+
+<div><h1  class=" text-center  text-warning  mt-5" data-aos="zoom-in-up" id="pp">BEST SELLING PRODUCTS</h1></div>
+
+
+
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/bad.jpg" class="card-img-top" alt="...">
+  <div class="card-body p=4">
+    <h2 class="card-title text-primary">Play Mat Set For New Born Baby</h2>
+    <h5 class=" text-secondary">Harmonium Multi-Functional Play Mat Set For New Born Baby – Pink</h5>     
+ <a href="./pdf/bad.docx"download="website_files" class="download-btn  btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs4,150</p>
+     </div>
+</div>
+</div>
+
+
+<div class="col-lg-1 col-md-1"></div>
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/g.webp" class="card-img-top img-resposnsive rounded" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary"> Tent House.</h2>
+    <h5 class="text-secondary ">Princess Castle Play Tent House. </h5>
+    <a href="./pdf/g.docx" download="website_files" class="download-btn btn btn-warning circle" style= ><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs4,900</p>
+     </div>
+</div>
+</div>
+
+
+<div class="col-lg-1 col-md-1"></div>
+
+<div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/ii.jpg" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Truk</h2>
+    <h5 class=" text-secondary">Truk With 8 Small Truk</h5>
+    <a href="./pdf/ii.docx" download="website_files" class="download-btn btn btn-warning circle"><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs2,500</p>
+     </div>
+</div>
+</div>
+
+<div class="col-lg-1 col-md-1"></div>
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/031.jpg" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Science Deluxe Lab Set</h2>
+    <h5 class=" text-secondary">Learning Resources Primary Science Deluxe Lab Set - 45 Pieces, Ages 3+, Preschool Science Kit Toys, STEM Toys, Experiments For Kids</h5>
+    <a href="./pdf/031.docx" download="website_files" class="download-btn btn btn-warning circle" ><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs13,222</p>
+     </div>
+</div>
+</div>
+
+<div class="col-lg-1 col-md-1"></div>
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/bl.webp" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Balance Activity</h2>
+    <h5 class=" text-secondary">Numberblocks® Blockzee™ Balance Activity Set</h5>
+    <a href="./pdf/bl.docx" download="website_files" class="download-btn btn btn-warning circle" ><i class="bi bi-download"></i></a>
+    <p class="text-danger">Rs13,222</p>
+     </div>
+</div>
+</div>
+
+
+<div class="col-lg-1 col-md-1"></div>
+
+<div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/tow.webp" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary">Busy Board for Toddlers</h2>
+    <h5 class=" text-secondary">Montessori Sensory Multiple Activities Busy Board for Toddlers - 213</h5>
+    <a href="./pdf/tow.docx" download="website_files" class="download-btn btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs5,750</p>
+     </div>
+</div>
+</div>
+
+
+<div class="col-lg-1 col-md-1"></div>
+
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/mm.webp" class="card-img-top" alt="...">
+  <div class="card-body p=4">
+    <h2 class="card-title text-primary"> YaaYi Fashion BOY </h2>
+    <h5 class=" text-secondary">YaaYi Fashion BOY Toy for Kids. (Multicolor)</h5>     
+ <a href="./pdf/mm.docx"download="website_files" class="download-btn  btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs500</p>
+     </div>
+</div>
+</div>
+
+<div class="col-lg-1 col-md-1"></div>
+
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/fb611.jpg" class="card-img-top" alt="...">
+  <div class="card-body p-4">
+    <h2 class="card-title text-primary"> Basketball Hyper Neon</h2>
+    <h5 class=" text-secondary">Electronic Arcade Basketball Hyper Neon</h5>
+    <a href="./pdf/fb611.docx" download="website_files" class="download-btn btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs20,599</p>
+     </div>
+</div>
+</div>
+
+
+<div class="col-lg-1 col-md-1"></div>
+
+
+
+ <div class="col-lg-3 col-md-6 col-sm-12    mb-5   rounded">
+<div class="card rounded shadow" >
+  <img src="./image/stem.jpg" class="card-img-top" alt="...">
+  <div class="card-body p=4">
+    <h2 class="card-title text-primary">Solar Robot Educational Science Building Experiment Kits</h2>
+    <h5 class=" text-secondary">STEM Toys for Kids Ages 8-13, Christmas Birthday Gifts for 8 9 10 11 12 13 14 Year Old Teen Boys Girls, 6-in-1 Solar Robot Educational Science Building Experiment Kits</h5>     
+ <a href="./pdf/stem.docx"download="website_files" class="download-btn  btn btn-warning circle"><i class="bi bi-download"></i></a>
+     <p class="text-danger">Rs9,999</p>
+     </div>
+</div>
+</div>
+
+
+
+
+</div>
+</div>
+<!---Cards Close-->
+
+<!----footer-->
+ <footer class="footer-main  bottom"  style="background-color: rgba(125, 188, 255, 0.1) !important; overflow-x: hidden;">
+  <div class="container">
+    
+    
+    <div class="row address-main">
+       <div class="col-lg-3 col-sm-12 col-xs-12">
+<img src="./image/99.png" class="card-img-left" alt="..." href="Index.html">
+<p>Toyo Toys is a toy brand focused on creating fun, engaging, and kid-friendly products that spark imagination and creativity. With a variety of toys designed for play, learning, and entertainment Toys.</p>
+       </div>
+      <div class="col-lg-3 col-sm-12 col-xs-12">
+        <div class="address-box clearfix">
+          
+          <div class="add-content">
+        <a class="nav-link active" aria-current="page" href="Index.html"><h5>Home</h5></a> <br>
+         <a class="nav-link active" aria-current="page" href="Storelocation.html"><h5>Store Location</h5></a> <br>
+          <a class="nav-link active" aria-current="page" href="About Us.html"><h5>About Us</h5></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-12 col-xs-12">
+        <div class="address-box clearfix">
+         
+          <div class="add-content">
+            <h5>Brands</h5>
+            <a class="dropdown-item" href="Learning Resources.html">Learning Resources</a>
+              <a class="dropdown-item" href="Crayola.html">Crayola</a>
+               <a class="dropdown-item" href="Hand2Mind.html">Hand2Mind</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-12 col-xs-12">
+        <div class="address-box clearfix">
+         
+          <div class="add-content">
+            <h5>Email</h5>
+            <p>arqam2508dstc@aptechsite.net</p>
+            <p>+92 3192121327</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+</footer>
+<!---footer close-->
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<!------
+https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwjzwYed8uyRAxVDk1AGHWpkNcoYACICCAEQAhoCZGc&co=1&ase=2&gclid=Cj0KCQiA9t3KBhCQARIsAJOcR7w5cwFbEyT4HgGsLihVb4Yo6Zcx2l-EzjeWQPnQeDR1QoBK7YtejDsaAo7MEALw_wcB&cid=CAASuwHkaH4hd-CUDxra06HvtT7q_y5bNac75VSWL3Zb5JZ0oJLSUHsVlSLhqC4ZDfEdnT_VpAnqC-Xds_ru7nZJNzv0Q5MAwmCJFQ166Wy15igBI84CdHjvS6elGtnBR_HsCWrNrxFuTL_DkNCYTb8LQzh_CvWWiVaLH4b8PTNplstOl1qU_q-3hYW6ILKA5dFBxTF-j08vZzkvuqvYrQ5xx4CKIdq_HCh9Du9n0yW7FMUfvJXglAPrl9aX3DCm&cce=2&category=acrcp_v1_32&sig=AOD64_05JO42jLk2xDEnFu_6v9iTmKxtAg&q&nis=4&adurl=https://www.amazon.com/s/?ie%3DUTF8%26keywords%3Dtravel%2Bpack%2Btoys%26index%3Daps%26tag%3Dhydglogoo-20%26ref%3Dpd_sl_91kmxja4ts_b%26adgrpid%3D168674449601%26hvpone%3D%26hvptwo%3D%26hvadid%3D706453317738%26hvpos%3D%26hvnetw%3Dg%26hvrand%3D6923384437605645535%26hvqmt%3Db%26hvdev%3Dc%26hvdvcmdl%3D%26hvlocint%3D%26hvlocphy%3D9198368%26hvtargid%3Dkwd-821147726830%26hydadcr%3D9727_13715497%26mcid%3D4a5fc4ff9e9038f4a61023d28edcfc61&ved=2ahUKEwjduYGd8uyRAxVjQ0EAHTyLFT8Q0Qx6BAgLEAE
+
+
+https://www.toycompany.pk/collections/baby-toys?srsltid=AfmBOoq_RXgpz5lsaJh7UJF3ZsZ8HxD1iVJMfhwSJgXaVq_WPtk5B4Dj
+-->
